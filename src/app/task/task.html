@@ -1,0 +1,6 @@
+@if (task) {
+  <div [class.is-due]="task.isDueToday">
+    <p>{{ task.name }} at {{ task.time }}</p>
+  </div>
+  <button (click)="onComplete()">Complete Task</button>
+}
